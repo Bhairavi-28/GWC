@@ -42,7 +42,7 @@ Understood ethical design and inclusion in AI.
     ┣ 📂 Cybersecurity/
      ┣ 📜 README.md
 
-     (Note: Certain files may not appear due to sync delays between local and remote environments.)
+(Note: Certain files may not appear due to sync delays between local and remote environments.)
 
      ⚙️ Tools & Platforms
 
@@ -55,13 +55,15 @@ Understood ethical design and inclusion in AI.
      Python, JavaScript, HTML, CSS
 
 
-     🌟 Reflections
+🌟 Reflections
 
-     This repository represents a turning point — where learning met persistence.
-     It’s not just code, but a record of growth, mistakes, breakthroughs, and long nights spent learning what it truly means to build from scratch.
+This repository represents a turning point — where learning met persistence.
+It’s not just code, but a record of growth, mistakes, breakthroughs, and long nights spent learning what it truly means to build from scratch.
 
 
-     ---
+---
 
 (PS: Yes I'm working on this through my phone hence the delays. 🤪 
 Anyways have fun✨) 
+
+These were completed under the GWC summer program, but due to workspace limitations and sync issues, I’m in the process of re-uploading my local files. My mentor can confirm the original work and timeline.
