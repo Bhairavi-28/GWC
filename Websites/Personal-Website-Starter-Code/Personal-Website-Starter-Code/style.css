@@ -1,0 +1,84 @@
+/* STYLE SECTIONING TAGS */
+
+/*body {
+ background-color: lightcyan; 
+}*/
+
+/* STYLE TEXT */
+
+/*h1 {
+  color: navy;
+} */
+
+/* STYLE IMAGES */
+
+/* STYLE NAV BAR */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Firesoul */
+  --fire-blood-red: #8B0000;
+  --fire-gold: #FFD700;
+  --fire-cream: #FAF3E0;
+  --fire-glow: #FF4500;
+
+  /* Wintermind */
+  --winter-deep-blue: #0A1172;
+  --winter-light-blue: #E0F7FA;
+  --winter-silver: #C0C0C0;
+  --winter-white: #F0F8FF;
+}
+
+/* Firesoul Theme - Home Page */
+.firesoul-theme {
+  background-color: var(--fire-cream);
+  color: var(--fire-blood-red);
+}
+.firesoul-theme h1, 
+.firesoul-theme h2, 
+.firesoul-theme h3 {
+  color: var(--fire-glow);
+}
+.firesoul-theme a {
+  color: var(--fire-gold);
+  text-decoration: none;
+  font-weight: bold;
+}
+.firesoul-theme a:hover {
+  color: var(--fire-blood-red);
+}
+
+/* Wintermind Theme - Portfolio Page */
+.wintermind-theme {
+  background-color: var(--winter-light-blue);
+  color: var(--winter-deep-blue);
+}
+.wintermind-theme h1, 
+.wintermind-theme h2, 
+.wintermind-theme h3 {
+  color: var(--winter-deep-blue);
+}
+.wintermind-theme a {
+  color: var(--winter-silver);
+  text-decoration: none;
+  font-weight: bold;
+}
+.wintermind-theme a:hover {
+  color: var(--winter-deep-blue);
+}
+
+body {
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  font-weight: 400;
+}
+
